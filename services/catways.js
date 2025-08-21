@@ -4,7 +4,7 @@ const Catway = require('../models/catway');
 exports.add = async (req, res, next) => {
     const temp = ({
         catwayNumber: req.body.catwayNumber,
-        catwayType: req.body.catwayType,
+        catwayType: req.body.catwayType.toLowerCase(),
         catwayState:req.body.catwayState
 
     });

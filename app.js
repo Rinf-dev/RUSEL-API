@@ -7,6 +7,7 @@ const { initClientConnection } = require('./db/mongo'); // Importer la fonction 
 const usersRouters = require('./routes/users');
 const indexRouter = require('./routes/index');
 const catwaysRouters = require('./routes/catways');
+const reservationsRouters = require('./routes/reservations');
 
 const app = express();
 

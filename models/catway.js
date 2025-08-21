@@ -14,7 +14,8 @@ const CatwaysSchema = new Schema({
     catwayType: {
         type: String,
         trim: true,
-        required: [true, 'Le Type est requis']
+         enum: ['long', 'short'],
+        required: [true, 'Le Type est requis'],
 
     },
     catwayState: {
